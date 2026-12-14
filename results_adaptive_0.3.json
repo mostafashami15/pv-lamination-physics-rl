@@ -1,0 +1,245 @@
+[
+ {
+  "config": {
+   "lot_cv": 0.3,
+   "lot_size": 20,
+   "drift_sd": 0.1,
+   "qc_cv": 0.05
+  },
+  "baseline": [
+   {
+    "reduction_pct": 0.0,
+    "undercure_pct": 22.54,
+    "mean_cycle_min": 26.0
+   },
+   {
+    "reduction_pct": 0.0,
+    "undercure_pct": 27.83,
+    "mean_cycle_min": 26.0
+   },
+   {
+    "reduction_pct": 0.0,
+    "undercure_pct": 23.0,
+    "mean_cycle_min": 26.0
+   },
+   {
+    "reduction_pct": 0.0,
+    "undercure_pct": 20.59,
+    "mean_cycle_min": 26.0
+   },
+   {
+    "reduction_pct": 0.0,
+    "undercure_pct": 21.34,
+    "mean_cycle_min": 26.0
+   }
+  ],
+  "best_fixed": [
+   {
+    "reduction_pct": -9.134615384615383,
+    "undercure_pct": 2.96,
+    "mean_cycle_min": 28.375,
+    "recipe": [
+     158.0,
+     17.0
+    ]
+   },
+   {
+    "reduction_pct": -9.134615384615383,
+    "undercure_pct": 2.5,
+    "mean_cycle_min": 28.375,
+    "recipe": [
+     158.0,
+     17.0
+    ]
+   },
+   {
+    "reduction_pct": -9.134615384615383,
+    "undercure_pct": 2.09,
+    "mean_cycle_min": 28.375,
+    "recipe": [
+     158.0,
+     17.0
+    ]
+   },
+   {
+    "reduction_pct": -9.134615384615383,
+    "undercure_pct": 2.3800000000000003,
+    "mean_cycle_min": 28.375,
+    "recipe": [
+     158.0,
+     17.0
+    ]
+   },
+   {
+    "reduction_pct": -9.134615384615383,
+    "undercure_pct": 2.16,
+    "mean_cycle_min": 28.375,
+    "recipe": [
+     158.0,
+     17.0
+    ]
+   }
+  ],
+  "model_ff": [
+   {
+    "reduction_pct": 0.8656249999999998,
+    "undercure_pct": 2.96,
+    "mean_cycle_min": 25.7749375,
+    "margin_C": 6.0
+   },
+   {
+    "reduction_pct": 0.21850961538461341,
+    "undercure_pct": 2.5,
+    "mean_cycle_min": 25.9431875,
+    "margin_C": 6.0
+   },
+   {
+    "reduction_pct": 0.7862980769230806,
+    "undercure_pct": 2.09,
+    "mean_cycle_min": 25.7955625,
+    "margin_C": 6.0
+   },
+   {
+    "reduction_pct": 1.4513942307692318,
+    "undercure_pct": 2.3800000000000003,
+    "mean_cycle_min": 25.6226375,
+    "margin_C": 6.0
+   },
+   {
+    "reduction_pct": 1.9258653846153815,
+    "undercure_pct": 2.16,
+    "mean_cycle_min": 25.499275,
+    "margin_C": 6.0
+   }
+  ],
+  "dqn": [
+   {
+    "reduction_pct": 0.744999999999999,
+    "undercure_pct": 3.11,
+    "mean_cycle_min": 25.8063,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 4.8346634615384545,
+    "undercure_pct": 2.71,
+    "mean_cycle_min": 24.7429875,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 3.2961538461538438,
+    "undercure_pct": 2.59,
+    "mean_cycle_min": 25.143,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 1.2941346153846158,
+    "undercure_pct": 2.55,
+    "mean_cycle_min": 25.663525,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 3.291875000000006,
+    "undercure_pct": 2.1999999999999997,
+    "mean_cycle_min": 25.1441125,
+    "penalty": 400.0
+   }
+  ],
+  "dqn_physics_state": [
+   {
+    "reduction_pct": 1.0270673076923105,
+    "undercure_pct": 3.1399999999999997,
+    "mean_cycle_min": 25.7329625,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 3.774951923076923,
+    "undercure_pct": 4.17,
+    "mean_cycle_min": 25.0185125,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 0.4305288461538454,
+    "undercure_pct": 2.7199999999999998,
+    "mean_cycle_min": 25.8880625,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 3.5279326923076906,
+    "undercure_pct": 2.5700000000000003,
+    "mean_cycle_min": 25.0827375,
+    "penalty": 400.0
+   },
+   {
+    "reduction_pct": 4.704519230769236,
+    "undercure_pct": 3.2099999999999995,
+    "mean_cycle_min": 24.776825,
+    "penalty": 400.0
+   }
+  ],
+  "dqn_no_cure_penalty": [
+   {
+    "reduction_pct": 28.365384615384613,
+    "undercure_pct": 98.49,
+    "mean_cycle_min": 18.625
+   },
+   {
+    "reduction_pct": 28.365384615384613,
+    "undercure_pct": 96.71,
+    "mean_cycle_min": 18.625
+   },
+   {
+    "reduction_pct": 28.365384615384613,
+    "undercure_pct": 98.11999999999999,
+    "mean_cycle_min": 18.625
+   },
+   {
+    "reduction_pct": 28.365384615384613,
+    "undercure_pct": 97.48,
+    "mean_cycle_min": 18.625
+   },
+   {
+    "reduction_pct": 28.365384615384613,
+    "undercure_pct": 96.74000000000001,
+    "mean_cycle_min": 18.625
+   }
+  ],
+  "summary": {
+   "baseline": {
+    "reduction_mean": 0.0,
+    "reduction_sd": 0.0,
+    "undercure_mean": 23.060000000000002,
+    "undercure_sd": 2.8322341004938125
+   },
+   "best_fixed": {
+    "reduction_mean": -9.134615384615383,
+    "reduction_sd": 0.0,
+    "undercure_mean": 2.418,
+    "undercure_sd": 0.34499275354708536
+   },
+   "model_ff": {
+    "reduction_mean": 1.0495384615384613,
+    "reduction_sd": 0.6563470004389494,
+    "undercure_mean": 2.418,
+    "undercure_sd": 0.34499275354708536
+   },
+   "dqn": {
+    "reduction_mean": 2.692365384615384,
+    "reduction_sd": 1.6628811263012588,
+    "undercure_mean": 2.632,
+    "undercure_sd": 0.32774990465292286
+   },
+   "dqn_physics_state": {
+    "reduction_mean": 2.693000000000001,
+    "reduction_sd": 1.8579592055245708,
+    "undercure_mean": 3.162,
+    "undercure_sd": 0.6254358480291963
+   },
+   "dqn_no_cure_penalty": {
+    "reduction_mean": 28.365384615384613,
+    "reduction_sd": 0.0,
+    "undercure_mean": 97.50800000000001,
+    "undercure_sd": 0.8009806489547632
+   }
+  }
+ }
+]

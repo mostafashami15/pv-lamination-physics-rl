@@ -1,0 +1,107 @@
+{
+  "PI-DQN (submitted reward)": {
+    "sustained_mean": 7.778446883801888,
+    "sustained_sd": 2.953042966515322,
+    "sustained_ci95": [
+      6.3963802326957016,
+      9.160513534908075
+    ],
+    "greedy_mean": 7.2657620500226,
+    "greedy_sd": 5.301905533567783,
+    "peak_mean": 18.06992503057139,
+    "peak_sd": 2.4297439923596493,
+    "runs_sustained_ge_5": 17,
+    "runs_sustained_ge_8": 14,
+    "shapiro_p": 0.00023488904379120095,
+    "infeasible_frac_mean": 0.020281249999999994,
+    "convergence_episode_mean": 105.3,
+    "convergence_episode_sd": 15.637673807355847,
+    "greedy_T_mean": 156.965,
+    "greedy_hold_mean": 14.800000000000002,
+    "evals_per_run": 4800
+  },
+  "PI-DQN without +5 band bonus": {
+    "sustained_mean": 7.67660952846928,
+    "sustained_sd": 3.3173133888736364,
+    "sustained_ci95": [
+      6.124059071866733,
+      9.229159985071828
+    ],
+    "greedy_mean": 6.27334810909222,
+    "greedy_sd": 5.371054053852957,
+    "peak_mean": 17.42847336487535,
+    "peak_sd": 2.72064796403707,
+    "runs_sustained_ge_5": 17,
+    "runs_sustained_ge_8": 15,
+    "shapiro_p": 7.933768256847437e-05,
+    "infeasible_frac_mean": 0.0075625,
+    "convergence_episode_mean": 101.95,
+    "convergence_episode_sd": 19.67224868745443,
+    "greedy_T_mean": 157.175,
+    "greedy_hold_mean": 15.059999999999999,
+    "evals_per_run": 4800
+  },
+  "Vanilla DQN (time-only reward)": {
+    "sustained_mean": 17.691243902068116,
+    "sustained_sd": 2.986048367035732,
+    "sustained_ci95": [
+      16.29373024802872,
+      19.088757556107513
+    ],
+    "greedy_mean": 17.61374823619933,
+    "greedy_sd": 3.196095128615668,
+    "peak_mean": 20.67299425509163,
+    "peak_sd": 1.817483020389527,
+    "runs_sustained_ge_5": 20,
+    "runs_sustained_ge_8": 19,
+    "shapiro_p": 4.2217010113936326e-05,
+    "infeasible_frac_mean": 0.30739583333333337,
+    "convergence_episode_mean": 99.8,
+    "convergence_episode_sd": 15.312877277844153,
+    "greedy_T_mean": 157.53500000000003,
+    "greedy_hold_mean": 13.400000000000006,
+    "evals_per_run": 4800
+  },
+  "PI-DQN 32x32": {
+    "sustained_mean": 10.711256861736127,
+    "sustained_sd": 1.2061665458976762,
+    "sustained_ci95": [
+      10.146753541714261,
+      11.275760181757992
+    ],
+    "greedy_mean": 9.935236330196917,
+    "greedy_sd": 1.8566359745170526,
+    "peak_mean": 19.00418996981083,
+    "peak_sd": 1.8164004205149544,
+    "runs_sustained_ge_5": 20,
+    "runs_sustained_ge_8": 19,
+    "shapiro_p": 0.22868585420687942,
+    "infeasible_frac_mean": 0.02109375,
+    "convergence_episode_mean": 103.4,
+    "convergence_episode_sd": 14.291697994953132,
+    "greedy_T_mean": 157.64000000000001,
+    "greedy_hold_mean": 14.710000000000003,
+    "evals_per_run": 4800
+  },
+  "PI-DQN 64x64": {
+    "sustained_mean": 11.194397854682164,
+    "sustained_sd": 0.7811236477424541,
+    "sustained_ci95": [
+      10.828820734343417,
+      11.55997497502091
+    ],
+    "greedy_mean": 11.099477603423246,
+    "greedy_sd": 1.3107028950251836,
+    "peak_mean": 18.40930821494676,
+    "peak_sd": 1.4034695852969923,
+    "runs_sustained_ge_5": 20,
+    "runs_sustained_ge_8": 20,
+    "shapiro_p": 0.42350831730871025,
+    "infeasible_frac_mean": 0.012979166666666667,
+    "convergence_episode_mean": 95.9,
+    "convergence_episode_sd": 15.694115558319773,
+    "greedy_T_mean": 157.88000000000005,
+    "greedy_hold_mean": 14.629999999999999,
+    "evals_per_run": 4800
+  }
+}

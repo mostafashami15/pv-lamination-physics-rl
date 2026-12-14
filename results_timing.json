@@ -1,0 +1,9 @@
+{
+ "train_seconds_20000_batches": 12.305821789,
+ "inference_us_median": 12.089000001935801,
+ "inference_us_p99": 32.666689995721754,
+ "cpu": "x86_64",
+ "cores_available": 4,
+ "python": "3.13.18",
+ "numpy": "2.5.3"
+}

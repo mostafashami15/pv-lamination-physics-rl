@@ -1,0 +1,118 @@
+{
+ "Ea_true_kJ": 110.9,
+ "cfg": {
+  "lot_cv": 0.1,
+  "lot_size": 20,
+  "drift_sd": 0.1,
+  "qc_cv": 0.05
+ },
+ "best_fixed": [
+  {
+   "reduction_pct": 6.25,
+   "undercure_pct": 1.0699999999999998,
+   "mean_cycle_min": 24.375
+  },
+  {
+   "reduction_pct": 8.173076923076923,
+   "undercure_pct": 3.4299999999999997,
+   "mean_cycle_min": 23.875
+  },
+  {
+   "reduction_pct": 4.326923076923077,
+   "undercure_pct": 0.31,
+   "mean_cycle_min": 24.875
+  },
+  {
+   "reduction_pct": 4.326923076923077,
+   "undercure_pct": 0.32,
+   "mean_cycle_min": 24.875
+  },
+  {
+   "reduction_pct": 4.326923076923077,
+   "undercure_pct": 0.2,
+   "mean_cycle_min": 24.875
+  }
+ ],
+ "model_ff": [
+  {
+   "reduction_pct": 9.924471153846152,
+   "undercure_pct": 0.53,
+   "mean_cycle_min": 23.4196375,
+   "margin_C": 2.25
+  },
+  {
+   "reduction_pct": 9.104567307692307,
+   "undercure_pct": 0.62,
+   "mean_cycle_min": 23.6328125,
+   "margin_C": 2.25
+  },
+  {
+   "reduction_pct": 9.707307692307698,
+   "undercure_pct": 0.5,
+   "mean_cycle_min": 23.4761,
+   "margin_C": 2.25
+  },
+  {
+   "reduction_pct": 11.091826923076923,
+   "undercure_pct": 1.27,
+   "mean_cycle_min": 23.116125,
+   "margin_C": 2.0
+  },
+  {
+   "reduction_pct": 11.217163461538467,
+   "undercure_pct": 0.6799999999999999,
+   "mean_cycle_min": 23.0835375,
+   "margin_C": 2.25
+  }
+ ],
+ "dqn": [
+  {
+   "reduction_pct": 8.641153846153848,
+   "undercure_pct": 0.61,
+   "mean_cycle_min": 23.7533,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 10.209375000000001,
+   "undercure_pct": 2.52,
+   "mean_cycle_min": 23.3455625,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 10.713605769230771,
+   "undercure_pct": 1.48,
+   "mean_cycle_min": 23.2144625,
+   "penalty": 20.0
+  },
+  {
+   "reduction_pct": 8.63605769230769,
+   "undercure_pct": 0.86,
+   "mean_cycle_min": 23.754625,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 8.779759615384613,
+   "undercure_pct": 0.95,
+   "mean_cycle_min": 23.7172625,
+   "penalty": 50.0
+  }
+ ],
+ "best_fixed_summary": [
+  5.480769230769231,
+  1.7200522903844535,
+  1.066,
+  1.3662466834360476
+ ],
+ "model_ff_summary": [
+  10.20906730769231,
+  0.9149044111775219,
+  0.72,
+  0.31567388235329197
+ ],
+ "dqn_summary": [
+  9.395990384615384,
+  0.9905454421555956,
+  1.284,
+  0.7602170742623452
+ ]
+}

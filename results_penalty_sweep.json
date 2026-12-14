@@ -1,0 +1,50 @@
+{
+ "0.0": {
+  "reduction_mean": 28.365384615384613,
+  "reduction_sd": 0.0,
+  "undercure_mean": 100.0,
+  "undercure_sd": 0.0
+ },
+ "5.0": {
+  "reduction_mean": 17.848685897435896,
+  "reduction_sd": 1.0206356545158441,
+  "undercure_mean": 27.459999999999997,
+  "undercure_sd": 3.0086043275911183
+ },
+ "10.0": {
+  "reduction_mean": 12.433669871794871,
+  "reduction_sd": 0.2978763373380082,
+  "undercure_mean": 4.86,
+  "undercure_sd": 1.8185983613761452
+ },
+ "20.0": {
+  "reduction_mean": 10.987996794871796,
+  "reduction_sd": 0.37951627492628476,
+  "undercure_mean": 2.686666666666667,
+  "undercure_sd": 1.9624049870843006
+ },
+ "50.0": {
+  "reduction_mean": 8.912772435897436,
+  "reduction_sd": 1.1735852799176543,
+  "undercure_mean": 1.43,
+  "undercure_sd": 0.9707728879609279
+ },
+ "100.0": {
+  "reduction_mean": 6.690048076923077,
+  "reduction_sd": 2.062543292870899,
+  "undercure_mean": 1.5199999999999998,
+  "undercure_sd": 2.188241302964552
+ },
+ "200.0": {
+  "reduction_mean": 4.336746794871793,
+  "reduction_sd": 4.162152503767774,
+  "undercure_mean": 1.18,
+  "undercure_sd": 1.9661892075789658
+ },
+ "400.0": {
+  "reduction_mean": 2.028461538461539,
+  "reduction_sd": 2.7275095120651844,
+  "undercure_mean": 0.22333333333333336,
+  "undercure_sd": 0.24826061575153907
+ }
+}

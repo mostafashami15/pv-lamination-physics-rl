@@ -1,0 +1,1 @@
+0.1 60000 [{"reduction_pct": 9.45096153846153, "undercure_pct": 0.91, "mean_cycle_min": 23.54275, "penalty": 50.0}, {"reduction_pct": 9.853557692307687, "undercure_pct": 1.7500000000000002, "mean_cycle_min": 23.438075, "penalty": 50.0}, {"reduction_pct": 10.016346153846154, "undercure_pct": 0.7799999999999999, "mean_cycle_min": 23.39575, "penalty": 50.0}]

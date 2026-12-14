@@ -1,0 +1,17 @@
+{
+ "PI-DQN (submitted reward)": {
+  "greedy_feasible_runs": 20,
+  "greedy_mean_pct": 7.2657620500226,
+  "greedy_feasible_mean_pct": 7.2657620500226
+ },
+ "Vanilla DQN (time-only reward)": {
+  "greedy_feasible_runs": 6,
+  "greedy_mean_pct": 17.61374823619933,
+  "greedy_feasible_mean_pct": 15.689873108948854
+ },
+ "PI-DQN 64x64": {
+  "greedy_feasible_runs": 20,
+  "greedy_mean_pct": 11.099477603423246,
+  "greedy_feasible_mean_pct": 11.099477603423246
+ }
+}

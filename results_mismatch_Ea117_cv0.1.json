@@ -1,0 +1,118 @@
+{
+ "Ea_true_kJ": 117.7,
+ "cfg": {
+  "lot_cv": 0.1,
+  "lot_size": 20,
+  "drift_sd": 0.1,
+  "qc_cv": 0.05
+ },
+ "best_fixed": [
+  {
+   "reduction_pct": 6.25,
+   "undercure_pct": 0.41000000000000003,
+   "mean_cycle_min": 24.375
+  },
+  {
+   "reduction_pct": 8.173076923076923,
+   "undercure_pct": 2.5700000000000003,
+   "mean_cycle_min": 23.875
+  },
+  {
+   "reduction_pct": 4.326923076923077,
+   "undercure_pct": 0.09,
+   "mean_cycle_min": 24.875
+  },
+  {
+   "reduction_pct": 6.25,
+   "undercure_pct": 0.66,
+   "mean_cycle_min": 24.375
+  },
+  {
+   "reduction_pct": 6.25,
+   "undercure_pct": 0.38999999999999996,
+   "mean_cycle_min": 24.375
+  }
+ ],
+ "model_ff": [
+  {
+   "reduction_pct": 10.747259615384614,
+   "undercure_pct": 0.41000000000000003,
+   "mean_cycle_min": 23.2057125,
+   "margin_C": 2.0
+  },
+  {
+   "reduction_pct": 10.752932692307688,
+   "undercure_pct": 0.96,
+   "mean_cycle_min": 23.2042375,
+   "margin_C": 1.75
+  },
+  {
+   "reduction_pct": 11.321298076923082,
+   "undercure_pct": 0.88,
+   "mean_cycle_min": 23.0564625,
+   "margin_C": 1.75
+  },
+  {
+   "reduction_pct": 11.873461538461537,
+   "undercure_pct": 1.09,
+   "mean_cycle_min": 22.9129,
+   "margin_C": 1.75
+  },
+  {
+   "reduction_pct": 12.791826923076924,
+   "undercure_pct": 0.7000000000000001,
+   "mean_cycle_min": 22.674125,
+   "margin_C": 1.75
+  }
+ ],
+ "dqn": [
+  {
+   "reduction_pct": 9.349855769230768,
+   "undercure_pct": 0.72,
+   "mean_cycle_min": 23.5690375,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 11.037644230769235,
+   "undercure_pct": 2.55,
+   "mean_cycle_min": 23.1302125,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 9.063798076923076,
+   "undercure_pct": 1.16,
+   "mean_cycle_min": 23.6434125,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 9.89860576923077,
+   "undercure_pct": 0.79,
+   "mean_cycle_min": 23.4263625,
+   "penalty": 50.0
+  },
+  {
+   "reduction_pct": 10.783990384615386,
+   "undercure_pct": 1.05,
+   "mean_cycle_min": 23.1961625,
+   "penalty": 50.0
+  }
+ ],
+ "best_fixed_summary": [
+  6.25,
+  1.359820733051053,
+  0.8240000000000001,
+  0.9967346688060972
+ ],
+ "model_ff_summary": [
+  11.49735576923077,
+  0.860946773366332,
+  0.808,
+  0.2635716221447218
+ ],
+ "dqn_summary": [
+  10.026778846153848,
+  0.865621639548731,
+  1.254,
+  0.7467462755179967
+ ]
+}
