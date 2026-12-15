@@ -1,0 +1,67 @@
+{
+  "t95_min": {
+    "135": 47.26,
+    "137.8": 37.83,
+    "140": 31.82,
+    "145": 21.63,
+    "147.8": 17.49,
+    "150": 14.83,
+    "152": 12.79,
+    "155": 10.26
+  },
+  "nominal_cold_spot": {
+    "plant approx 135C/15 + 150C/15": {
+      "X": 0.9655,
+      "dose_in_t95_units": 1.123,
+      "share_from_chamber1": 0.237
+    },
+    "plant range low 135C/12 + 150C/15": {
+      "X": 0.9595,
+      "dose_in_t95_units": 1.07,
+      "share_from_chamber1": 0.199
+    },
+    "plant range high 140C/15 + 150C/15": {
+      "X": 0.9766,
+      "dose_in_t95_units": 1.254,
+      "share_from_chamber1": 0.316
+    },
+    "chamber 2 only 150C/15": {
+      "X": 0.9234,
+      "dose_in_t95_units": 0.858,
+      "share_from_chamber1": 0.0
+    },
+    "supplier min 135C/8 + 145C/10": {
+      "X": 0.797,
+      "dose_in_t95_units": 0.532,
+      "share_from_chamber1": 0.266
+    },
+    "supplier max 140C/15 + 150C/12": {
+      "X": 0.961,
+      "dose_in_t95_units": 1.083,
+      "share_from_chamber1": 0.366
+    },
+    "paper baseline 155C/15 (single stage)": {
+      "X": 0.9759,
+      "dose_in_t95_units": 1.244,
+      "share_from_chamber1": 0.0
+    }
+  },
+  "undercure_pct": {
+    "cv0.0: plant approx 135C/15 + 150C/15": 19.02,
+    "cv0.0: plant range low 135C/12 + 150C/15": 38.12,
+    "cv0.0: chamber 2 only 150C/15": 100.0,
+    "cv0.0: paper baseline 155C/15 (single stage)": 0.0,
+    "cv0.1: plant approx 135C/15 + 150C/15": 24.79,
+    "cv0.1: plant range low 135C/12 + 150C/15": 37.27,
+    "cv0.1: chamber 2 only 150C/15": 88.88,
+    "cv0.1: paper baseline 155C/15 (single stage)": 6.41,
+    "cv0.2: plant approx 135C/15 + 150C/15": 31.45,
+    "cv0.2: plant range low 135C/12 + 150C/15": 39.88,
+    "cv0.2: chamber 2 only 150C/15": 76.37,
+    "cv0.2: paper baseline 155C/15 (single stage)": 16.53,
+    "cv0.3: plant approx 135C/15 + 150C/15": 34.33,
+    "cv0.3: plant range low 135C/12 + 150C/15": 40.32,
+    "cv0.3: chamber 2 only 150C/15": 66.89,
+    "cv0.3: paper baseline 155C/15 (single stage)": 23.06
+  }
+}

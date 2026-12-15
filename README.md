@@ -18,6 +18,8 @@ Everything is a simulation. Needs Python 3.10+ and `pip install -r requirements.
 | `run_adaptive.py` | Study 2: baseline, best fixed recipe, physics feed-forward, DQN variants | Table 3, Fig. 3 |
 | `run_model_mismatch.py` | Study 2: wrong activation energy in the plant | Table 4 |
 | `run_penalty_sweep.py` | Study 2: effect of the under-cure penalty | Fig. 4 |
+| `real_recipe_check.py` | Cure model applied to the partner's two-chamber recipe (ranges) | Sec. 4.7 |
+| `run_criterion_sensitivity.py` | Study 2 repeated with the cure requirement X >= 0.92 | Table 5 |
 | `test_more_data.py` | Study 2: DQN with 60,000 training batches | Sec. 4.4 |
 | `run_timing.py` | Training time and decision latency (depends on the computer) | Sec. 4.5 |
 | `make_figures.py` | Figures 2-4 from the saved result files (written to `figs/`) | Figs. 2-4 |
@@ -29,6 +31,7 @@ Everything is a simulation. Needs Python 3.10+ and `pip install -r requirements.
 python run_rl_variants.py; python run_baselines.py; python greedy_feasibility.py   # Study 1 (minutes)
 python run_adaptive.py                                                             # Study 2, all lot-variation levels
 python run_model_mismatch.py; python run_penalty_sweep.py
+python real_recipe_check.py; python run_criterion_sensitivity.py 0.0 0.1 0.2 0.3
 python make_figures.py
 ```
 Random seeds are fixed inside each script. Timing results differ between computers.
